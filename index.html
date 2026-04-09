@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Nessuna Età — Una community per chi vuole sentirsi a proprio agio nella propria pelle, a qualsiasi età."/>
+  <title>Nessuna Età — La bellezza non ha una data di scadenza.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Jost:wght@200;300;400;500&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ══ SOCIAL FLOATING DOCK ══ -->
+  <aside class="social-dock" aria-label="Seguici sui social">
+    <a href="https://instagram.com/nessuna.eta" target="_blank" rel="noopener" class="dock-link" aria-label="Instagram">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="2" y="2" width="20" height="20" rx="5"/>
+        <circle cx="12" cy="12" r="4.5"/>
+        <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+      </svg>
+    </a>
+    <a href="https://tiktok.com/@nessuna.eta" target="_blank" rel="noopener" class="dock-link" aria-label="TikTok">
+      <svg viewBox="0 0 24 24" fill="currentColor">
+        <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.27 8.27 0 004.84 1.55V6.79a4.85 4.85 0 01-1.07-.1z"/>
+      </svg>
+    </a>
+    <a href="https://pinterest.com/nessuna_eta" target="_blank" rel="noopener" class="dock-link" aria-label="Pinterest">
+      <svg viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 0C5.37 0 0 5.37 0 12c0 5.08 3.16 9.43 7.63 11.17-.1-.95-.2-2.4.04-3.44.22-.94 1.41-5.97 1.41-5.97s-.36-.72-.36-1.78c0-1.67.97-2.91 2.17-2.91 1.02 0 1.52.77 1.52 1.69 0 1.03-.66 2.57-.99 4-.28 1.19.6 2.17 1.78 2.17 2.13 0 3.77-2.25 3.77-5.5 0-2.87-2.06-4.88-5.01-4.88-3.41 0-5.42 2.56-5.42 5.21 0 1.03.4 2.14.89 2.74a.36.36 0 01.08.34l-.33 1.36c-.05.22-.17.27-.4.16-1.5-.7-2.44-2.89-2.44-4.65 0-3.79 2.75-7.26 7.93-7.26 4.16 0 7.4 2.97 7.4 6.93 0 4.14-2.61 7.46-6.23 7.46-1.22 0-2.36-.63-2.75-1.38l-.75 2.85c-.27 1.04-1 2.35-1.49 3.15C9.57 23.81 10.76 24 12 24c6.63 0 12-5.37 12-12S18.63 0 12 0z"/>
+      </svg>
+    </a>
+    <div class="dock-line"></div>
+  </aside>
+
+  <!-- ══ NAV ══ -->
+  <nav id="nav">
+    <a href="#" class="wordmark">Nessuna Età</a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Apri menu" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links" role="list">
+      <li><a href="#manifesto" class="nav-a">Manifesto</a></li>
+      <li><a href="#eventi" class="nav-a">Esperienze</a></li>
+      <li><a href="#community" class="nav-a">Community</a></li>
+      <li><a href="#community" class="nav-a nav-cta">Entra →</a></li>
+    </ul>
+  </nav>
+
+  <!-- ══ ① HERO ══ -->
+  <section id="hero" aria-label="Hero">
+    <!-- Grain texture overlay -->
+    <div class="hero-grain" aria-hidden="true"></div>
+
+    <!-- Orb visual composition -->
+    <div class="hero-visual" aria-hidden="true">
+      <div class="hero-orb"></div>
+      <div class="hero-orb-glow"></div>
+
+      <!-- Decorative SVG ring with compass marks -->
+      <svg class="hero-ring" viewBox="0 0 600 600" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <!-- Outer ellipse -->
+        <ellipse cx="300" cy="300" rx="270" ry="285" stroke="#C4A070" stroke-width="0.6" opacity="0.35"/>
+        <!-- Inner ellipse -->
+        <ellipse cx="300" cy="300" rx="240" ry="255" stroke="#C4A070" stroke-width="0.4" opacity="0.2"/>
+        <!-- Cardinal tick marks -->
+        <line x1="300" y1="10" x2="300" y2="38" stroke="#C4A070" stroke-width="0.8" opacity="0.7"/>
+        <line x1="300" y1="562" x2="300" y2="590" stroke="#C4A070" stroke-width="0.8" opacity="0.7"/>
+        <line x1="10" y1="300" x2="38" y2="300" stroke="#C4A070" stroke-width="0.8" opacity="0.7"/>
+        <line x1="562" y1="300" x2="590" y2="300" stroke="#C4A070" stroke-width="0.8" opacity="0.7"/>
+        <!-- Diagonal tick marks -->
+        <line x1="80" y1="80" x2="98" y2="98" stroke="#C4A070" stroke-width="0.5" opacity="0.4"/>
+        <line x1="520" y1="80" x2="502" y2="98" stroke="#C4A070" stroke-width="0.5" opacity="0.4"/>
+        <line x1="80" y1="520" x2="98" y2="502" stroke="#C4A070" stroke-width="0.5" opacity="0.4"/>
+        <line x1="520" y1="520" x2="502" y2="502" stroke="#C4A070" stroke-width="0.5" opacity="0.4"/>
+        <!-- Cardinal dots -->
+        <circle cx="300" cy="14" r="2.5" fill="#C4A070" opacity="0.6"/>
+        <circle cx="300" cy="586" r="2.5" fill="#C4A070" opacity="0.6"/>
+        <circle cx="14" cy="300" r="2.5" fill="#C4A070" opacity="0.6"/>
+        <circle cx="586" cy="300" r="2.5" fill="#C4A070" opacity="0.6"/>
+      </svg>
+
+      <!-- Botanical accent lines -->
+      <svg class="hero-botanical" viewBox="0 0 200 400" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M100 380 Q60 300 80 200 Q100 100 90 20" stroke="#C4A070" stroke-width="0.6" opacity="0.3"/>
+        <path d="M90 200 Q50 190 30 160" stroke="#C4A070" stroke-width="0.5" opacity="0.25"/>
+        <path d="M85 240 Q45 240 25 220" stroke="#C4A070" stroke-width="0.5" opacity="0.2"/>
+        <circle cx="30" cy="160" r="2" fill="#C4A070" opacity="0.3"/>
+        <circle cx="25" cy="220" r="2" fill="#C4A070" opacity="0.25"/>
+      </svg>
+    </div>
+
+    <!-- Hero text content -->
+    <div class="hero-content">
+      <span class="hero-eyebrow">N° 01 — Primavera/Estate 2025</span>
+      <h1 class="hero-headline">
+        <span class="hl-top">Nessuna</span>
+        <span class="hl-bottom">età.</span>
+      </h1>
+      <p class="hero-tagline">La tua stagione più luminosa è adesso.</p>
+
+      <div class="hero-actions">
+        <a href="#community" class="btn-primary">Entra nella community</a>
+        <div class="hero-social-row">
+          <a href="https://instagram.com/nessuna.eta" target="_blank" rel="noopener" class="social-pill">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+              <rect x="2" y="2" width="20" height="20" rx="5"/>
+              <circle cx="12" cy="12" r="4.5"/>
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+            </svg>
+            <span>@nessuna.eta</span>
+          </a>
+          <a href="https://tiktok.com/@nessuna.eta" target="_blank" rel="noopener" class="social-pill social-pill--tiktok">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.27 8.27 0 004.84 1.55V6.79a4.85 4.85 0 01-1.07-.1z"/>
+            </svg>
+            <span>@nessuna.eta</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="hero-scroll" aria-hidden="true">
+      <div class="scroll-line"></div>
+      <span class="scroll-label">Scroll</span>
+    </div>
+  </section>
+
+  <!-- ══ ② MANIFESTO ══ -->
+  <section id="manifesto" class="section-manifesto">
+    <header class="section-label reveal">Il Manifesto</header>
+
+    <div class="manifesto-grid">
+      <h2 class="manifesto-intro reveal reveal-d1">
+        Non siamo contro<br>il tempo —<br><em>siamo con esso.</em>
+      </h2>
+
+      <div class="manifesto-body">
+        <p class="manifesto-p reveal reveal-d2">
+          Nessuna Età nasce da una convinzione semplice: che la cura di sé non sia un lusso riservato a chi ha vent'anni, né una battaglia da combattere contro lo specchio. È un rituale quotidiano, silenzioso e profondamente personale.
+        </p>
+        <p class="manifesto-p reveal reveal-d3">
+          Crediamo nella bellezza che racconta storie — nelle mani che hanno impastato, abbracciato, costruito. Nella pelle che porta con sé la memoria di ogni estate trascorsa al sole, di ogni notte passata a ridere fino alle lacrime.
+        </p>
+        <p class="manifesto-p reveal reveal-d4">
+          Questo non è un progetto di anti-aging. È un progetto di <em>pro-vivere</em> — con curiosità, con cura, con la gioia di chi sa esattamente chi è e non ha più bisogno di chiedere il permesso di esistere.
+        </p>
+      </div>
+
+      <blockquote class="manifesto-pull reveal">
+        "La cosa più rivoluzionaria che una donna possa fare è invecchiare senza chiedere scusa."
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- ══ SOCIAL BAND (TikTok + Instagram) ══ -->
+  <section class="social-band" aria-label="Seguici sui social">
+    <div class="social-band-inner">
+      <div class="social-card reveal reveal-d1" id="social-card-ig">
+        <div class="sc-platform">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+            <rect x="2" y="2" width="20" height="20" rx="5"/>
+            <circle cx="12" cy="12" r="4.5"/>
+            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+          </svg>
+          Instagram
+        </div>
+        <p class="sc-copy">Bellezza, rituali, storie di donne reali.<br>Ogni giorno, con cura.</p>
+        <div class="sc-stat">14.2K <span>follower</span></div>
+        <a href="https://instagram.com/nessuna.eta" target="_blank" rel="noopener" class="sc-btn">
+          Seguici su Instagram →
+        </a>
+      </div>
+
+      <div class="social-card social-card--dark reveal reveal-d2" id="social-card-tk">
+        <div class="sc-platform">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.27 8.27 0 004.84 1.55V6.79a4.85 4.85 0 01-1.07-.1z"/>
+          </svg>
+          TikTok
+        </div>
+        <p class="sc-copy">Routine, skincare talks, mini-doc su donne che ispirano. Nessun filtro. Solo verità.</p>
+        <div class="sc-stat">8.9K <span>follower</span></div>
+        <a href="https://tiktok.com/@nessuna.eta" target="_blank" rel="noopener" class="sc-btn sc-btn--light">
+          Seguici su TikTok →
+        </a>
+      </div>
+
+      <div class="social-card social-card--blush reveal reveal-d3" id="social-card-pi">
+        <div class="sc-platform">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.08 3.16 9.43 7.63 11.17-.1-.95-.2-2.4.04-3.44.22-.94 1.41-5.97 1.41-5.97s-.36-.72-.36-1.78c0-1.67.97-2.91 2.17-2.91 1.02 0 1.52.77 1.52 1.69 0 1.03-.66 2.57-.99 4-.28 1.19.6 2.17 1.78 2.17 2.13 0 3.77-2.25 3.77-5.5 0-2.87-2.06-4.88-5.01-4.88-3.41 0-5.42 2.56-5.42 5.21 0 1.03.4 2.14.89 2.74a.36.36 0 01.08.34l-.33 1.36c-.05.22-.17.27-.4.16-1.5-.7-2.44-2.89-2.44-4.65 0-3.79 2.75-7.26 7.93-7.26 4.16 0 7.4 2.97 7.4 6.93 0 4.14-2.61 7.46-6.23 7.46-1.22 0-2.36-.63-2.75-1.38l-.75 2.85c-.27 1.04-1 2.35-1.49 3.15C9.57 23.81 10.76 24 12 24c6.63 0 12-5.37 12-12S18.63 0 12 0z"/>
+          </svg>
+          Pinterest
+        </div>
+        <p class="sc-copy">Moodboard di bellezza, ispirazione editoriale, beauty rituals curati per te.</p>
+        <div class="sc-stat">6.1K <span>follower</span></div>
+        <a href="https://pinterest.com/nessuna_eta" target="_blank" rel="noopener" class="sc-btn">
+          Seguici su Pinterest →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider reveal" aria-hidden="true">
+    <div class="div-line"></div>
+    <span class="div-mark">✦</span>
+    <div class="div-line"></div>
+  </div>
+
+  <!-- ══ ③ EVENTI ══ -->
+  <section id="eventi" class="section-eventi">
+    <header class="eventi-header">
+      <div class="reveal">
+        <div class="section-label">Esperienze &amp; Incontri</div>
+        <h2 class="section-title">Quello che<br><em>abbiamo vissuto.</em></h2>
+      </div>
+      <a href="#" class="link-arrow reveal">Scopri i prossimi eventi</a>
+    </header>
+
+    <div class="events-grid">
+      <article class="event-card reveal reveal-d1">
+        <div class="event-img event-img--rose">
+          <div class="event-img-deco" aria-hidden="true"></div>
+          <span class="event-tag">Workshop · Sold out</span>
+        </div>
+        <div class="event-body">
+          <time class="event-date" datetime="2025-02-14">14 Feb 2025 — Milano, Brera</time>
+          <h3 class="event-title">La Pelle che Abiti — Skincare Rituale</h3>
+          <p class="event-desc">Due ore con una dermatologa e una makeup artist per scoprire come costruire una routine che rispetti davvero la propria pelle matura.</p>
+          <a href="#" class="event-link">Leggi il racconto →</a>
+        </div>
+      </article>
+
+      <article class="event-card reveal reveal-d2">
+        <div class="event-img event-img--sage">
+          <div class="event-img-deco" aria-hidden="true"></div>
+          <span class="event-tag">Aperitivo · Community</span>
+        </div>
+        <div class="event-body">
+          <time class="event-date" datetime="2025-03-08">08 Mar 2025 — Roma, Prati</time>
+          <h3 class="event-title">Beauty Circle — Donne che si Raccontano</h3>
+          <p class="event-desc">Un incontro informale per condividere esperienze, segreti di bellezza e qualche calice di buon vino. Perché le cose più belle si scoprono in compagnia.</p>
+          <a href="#" class="event-link">Leggi il racconto →</a>
+        </div>
+      </article>
+
+      <article class="event-card reveal reveal-d3">
+        <div class="event-img event-img--camel">
+          <div class="event-img-deco" aria-hidden="true"></div>
+          <span class="event-tag">Masterclass · In arrivo</span>
+        </div>
+        <div class="event-body">
+          <time class="event-date" datetime="2025-03-22">22 Mar 2025 — Firenze</time>
+          <h3 class="event-title">Profumo di Sé — Profumeria Artistica</h3>
+          <p class="event-desc">Dalle note di testa al sillage: un percorso sensoriale per imparare a scegliere un profumo che sia una firma, non una moda.</p>
+          <a href="#" class="event-link">Prenota il tuo posto →</a>
+        </div>
+      </article>
+    </div>
+
+    <div class="eventi-cta reveal">
+      <a href="#" class="btn-primary">Scopri i prossimi eventi →</a>
+      <div class="eventi-social">
+        <span>Segui gli aggiornamenti su</span>
+        <a href="https://instagram.com/nessuna.eta" target="_blank" rel="noopener" class="inline-social">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          Instagram
+        </a>
+        <a href="https://tiktok.com/@nessuna.eta" target="_blank" rel="noopener" class="inline-social">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.27 8.27 0 004.84 1.55V6.79a4.85 4.85 0 01-1.07-.1z"/></svg>
+          TikTok
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider reveal" aria-hidden="true">
+    <div class="div-line"></div>
+    <span class="div-mark">✦</span>
+    <div class="div-line"></div>
+  </div>
+
+  <!-- ══ ④ COMMUNITY ══ -->
+  <section id="community" class="section-community">
+    <!-- Instagram preview -->
+    <div class="community-ig">
+      <div class="section-label reveal">Seguici su Instagram</div>
+      <h2 class="section-title reveal reveal-d1">Il feed<br><em>che ispira.</em></h2>
+      <div class="ig-grid reveal reveal-d2" aria-label="Preview Instagram feed">
+        <div class="ig-post ig-p1"><div class="ig-post-overlay" aria-hidden="true"></div></div>
+        <div class="ig-post ig-p2"><div class="ig-post-overlay" aria-hidden="true"></div></div>
+        <div class="ig-post ig-p3"><div class="ig-post-overlay" aria-hidden="true"></div></div>
+        <div class="ig-post ig-p4"><div class="ig-post-overlay" aria-hidden="true"></div></div>
+        <div class="ig-post ig-p5"><div class="ig-post-overlay" aria-hidden="true"></div></div>
+        <div class="ig-post ig-p6"><div class="ig-post-overlay" aria-hidden="true"></div></div>
+      </div>
+      <div class="ig-actions reveal reveal-d3">
+        <a href="https://instagram.com/nessuna.eta" target="_blank" rel="noopener" class="btn-outline">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+            <rect x="2" y="2" width="20" height="20" rx="5"/>
+            <circle cx="12" cy="12" r="4.5"/>
+            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+          </svg>
+          Seguici su Instagram
+        </a>
+        <a href="https://tiktok.com/@nessuna.eta" target="_blank" rel="noopener" class="btn-outline btn-outline--dark">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.27 8.27 0 004.84 1.55V6.79a4.85 4.85 0 01-1.07-.1z"/>
+          </svg>
+          Seguici su TikTok
+        </a>
+      </div>
+    </div>
+
+    <!-- Newsletter -->
+    <div class="community-nl">
+      <div class="section-label reveal">Newsletter</div>
+      <h2 class="section-title reveal reveal-d1">Una volta al mese,<br><em>solo cose belle.</em></h2>
+      <p class="nl-quote reveal reveal-d2">"Una cura mensile per chi non ha tempo ma ha gusto."</p>
+      <p class="nl-desc reveal reveal-d3">Storie di donne, consigli di bellezza, appuntamenti da segnare. Zero spam. Solo quello che vale la pena leggere — con un calice in mano.</p>
+      <div class="nl-form reveal reveal-d4">
+        <input class="nl-input" type="text" placeholder="Il tuo nome" autocomplete="given-name"/>
+        <input class="nl-input" type="email" placeholder="La tua email" autocomplete="email"/>
+        <button class="btn-primary nl-submit" type="button" id="nl-submit">Iscriviti →</button>
+        <p class="nl-privacy">Nessun dato condiviso. Disiscrizione in un click.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ ⑤ FEATURED ══ -->
+  <section id="featured" class="section-featured">
+    <div class="featured-inner">
+      <div class="featured-label reveal">Come raccontata da</div>
+      <blockquote class="featured-quote reveal reveal-d1">
+        "In un panorama editoriale che troppo spesso celebra la giovinezza come unico canone estetico, Nessuna Età si impone come voce controcorrente — raffinata, necessaria, e stranamente commovente. Non è un magazine di bellezza: è un atto politico scritto in corsivo."
+      </blockquote>
+      <div class="featured-meta reveal reveal-d2">
+        <span class="featured-source">Beesness Magazine</span>
+        <span class="featured-dot" aria-hidden="true"></span>
+        <span class="featured-issue">Rubrica Cultura · Marzo 2025</span>
+      </div>
+      <div class="featured-also reveal reveal-d3">
+        <span class="featured-also-label">Citata anche su</span>
+        <ul class="featured-press" role="list">
+          <li>Marie Claire</li>
+          <li>Grazia</li>
+          <li>Vogue.it</li>
+          <li>Elle</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ ⑥ FOOTER ══ -->
+  <footer id="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="footer-wordmark">Nessuna Età</span>
+        <span class="footer-tagline">La bellezza non ha una data di scadenza.</span>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <div class="footer-col">
+          <h3 class="footer-col-title">Esplora</h3>
+          <ul role="list">
+            <li><a href="#manifesto">Manifesto</a></li>
+            <li><a href="#eventi">Esperienze</a></li>
+            <li><a href="#community">Community</a></li>
+            <li><a href="#community">Newsletter</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-col-title">Social</h3>
+          <ul role="list">
+            <li>
+              <a href="https://instagram.com/nessuna.eta" target="_blank" rel="noopener" class="footer-social-a">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+                Instagram
+              </a>
+            </li>
+            <li>
+              <a href="https://tiktok.com/@nessuna.eta" target="_blank" rel="noopener" class="footer-social-a">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.27 8.27 0 004.84 1.55V6.79a4.85 4.85 0 01-1.07-.1z"/></svg>
+                TikTok
+              </a>
+            </li>
+            <li>
+              <a href="https://pinterest.com/nessuna_eta" target="_blank" rel="noopener" class="footer-social-a">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.08 3.16 9.43 7.63 11.17-.1-.95-.2-2.4.04-3.44.22-.94 1.41-5.97 1.41-5.97s-.36-.72-.36-1.78c0-1.67.97-2.91 2.17-2.91 1.02 0 1.52.77 1.52 1.69 0 1.03-.66 2.57-.99 4-.28 1.19.6 2.17 1.78 2.17 2.13 0 3.77-2.25 3.77-5.5 0-2.87-2.06-4.88-5.01-4.88-3.41 0-5.42 2.56-5.42 5.21 0 1.03.4 2.14.89 2.74a.36.36 0 01.08.34l-.33 1.36c-.05.22-.17.27-.4.16-1.5-.7-2.44-2.89-2.44-4.65 0-3.79 2.75-7.26 7.93-7.26 4.16 0 7.4 2.97 7.4 6.93 0 4.14-2.61 7.46-6.23 7.46-1.22 0-2.36-.63-2.75-1.38l-.75 2.85c-.27 1.04-1 2.35-1.49 3.15C9.57 23.81 10.76 24 12 24c6.63 0 12-5.37 12-12S18.63 0 12 0z"/></svg>
+                Pinterest
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-col-title">Contatti</h3>
+          <ul role="list">
+            <li><a href="mailto:ciao@nessuna-eta.it">ciao@nessuna-eta.it</a></li>
+            <li><a href="#">Press &amp; Media</a></li>
+            <li><a href="#">Collaborazioni</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-note">Nessuna Età è un progetto editoriale e una community.</p>
+      <p class="footer-copy">© 2025 Nessuna Età · <a href="#">Privacy</a> · <a href="#">Cookie</a></p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
